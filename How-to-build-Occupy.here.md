@@ -1,4 +1,4 @@
-Occupy.here will run on [any wifi router supported by OpenWrt](http://wiki.openwrt.org/toh), but the documentation is written for a specific router, the [TP-Link TL-WR703N](http://wiki.openwrt.org/toh/tp-link/tl-wr703n). It is light, portable, and runs off a standard 5V USB connection. Note that the default firmware is in Chinese only. That won’t be a problem, though, even if you aren’t proficient reading Chinese. The English-language [TP-Link TL-WR3020](http://wiki.openwrt.org/toh/tp-link/tl-mr3020) can also be substituted.
+Occupy.here will run on [any wifi router supported by OpenWrt](http://wiki.openwrt.org/toh), but the documentation is written for a specific router, the [TP-Link TL-WR703N](http://wiki.openwrt.org/toh/tp-link/tl-wr703n). It is light, portable, and runs off a 5V USB connection. Note that the default firmware is in Chinese only. That won’t be a problem, though, even if you aren’t proficient reading Chinese. The English-language [TP-Link TL-WR3020](http://wiki.openwrt.org/toh/tp-link/tl-mr3020) can also be substituted.
 
 ### Hardware you will need
 
