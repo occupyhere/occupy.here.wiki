@@ -29,7 +29,7 @@ Your USB stick should be formatted as FAT 32, with a single partition. This is t
 
 ### Bootstrapping Occupy.here
 
-At this point you should have an OpenWrt router, expanded with additional storage from the USB stick. When the router first powers on, it will blink its blue light. Once the light goes solid, we should be ready to continue.
+At this point you should have an OpenWrt router, expanded with additional storage from the USB stick. When the router first powers on, it will start blinking its blue light as it starts up. Once the light goes solid, you should be ready to continue.
 
 1. Connect your computer to the router via **Ethernet cable** and configure your computer so that it uses the IP address **192.168.1.2**. In OS X, go to **System Preferences** &rarr; **Network** &rarr; **Ethernet** (or Thunderbolt Ethernet). Choose **Manually** from the drop-down, then enter IP address **192.168.1.2**, Subnet Mask **255.255.255.0**, Router **192.168.1.1**.
 2. Open a **command line terminal**. On OS X, open **Applications** &rarr; **Utilities** &rarr; **Terminal.app**.
