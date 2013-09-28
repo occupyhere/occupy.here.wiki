@@ -2,17 +2,17 @@ Occupy.here will run on [any wifi router supported by OpenWrt](http://wiki.openw
 
 ### Hardware requirements
 
-* A **wifi router** [supported by OpenWrt](http://wiki.openwrt.org/toh). Recommended: [TP-Link TL-WR703N](http://wiki.openwrt.org/toh/tp-link/tl-wr703n) ([buy on Amazon](http://www.amazon.com/gp/product/B005VEJ3GM/))
-* A **USB stick**, anything over 1GB should work. Recommended: [Sandisk Cruzer Fit 8GB](http://www.sandisk.com/products/usb/drives/cruzer-fit/) ([buy on Amazon](http://www.amazon.com/SanDisk-Cruzer-SDCZ33-008G-B35-Flash-Drive/dp/B005FYNSUA))
-* A **computer** (with an Ethernet port)
-* An **ethernet cable**
-* Optional: **portable battery** ([buy on Amazon](http://www.amazon.com/dp/B005IHDVLU/))
+* A wifi router [supported by OpenWrt](http://wiki.openwrt.org/toh). Recommended: [TP-Link TL-WR703N](http://wiki.openwrt.org/toh/tp-link/tl-wr703n) ([buy on Amazon](http://www.amazon.com/gp/product/B005VEJ3GM/))
+* A USB stick, anything over 1GB should work. Recommended: [Sandisk Cruzer Fit 8GB](http://www.sandisk.com/products/usb/drives/cruzer-fit/) ([buy on Amazon](http://www.amazon.com/SanDisk-Cruzer-SDCZ33-008G-B35-Flash-Drive/dp/B005FYNSUA))
+* A computer (with an Ethernet port)
+* An ethernet cable
+* Optional: portable battery ([buy on Amazon](http://www.amazon.com/dp/B005IHDVLU/))
 
 ### Preparing the USB stick
 
 Your USB stick should be formatted as FAT 32, with a single partition. This is the default on most USB sticks, so you shouldn't have to do anything special.
 
-1. **Download occupy.here-r1.zip** and unzip the contents. You should see a folder called **occupy.here**.
+1. Download occupy.here-r1.zip and unzip the contents. You should see a folder called **occupy.here**.
 2. Plug in your USB stick and **copy the occupy.here folder** onto it. Keep the original folder on your computer, you'll need it again in a minute.
 3. Eject the USB stick and **plug it into your wifi router**.
 
