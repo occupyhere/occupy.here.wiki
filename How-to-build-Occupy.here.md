@@ -2,7 +2,7 @@ Occupy.here will run on [any wifi router supported by OpenWrt](http://wiki.openw
 
 ### Hardware you will need
 
-* A wifi router [supported by OpenWrt](http://wiki.openwrt.org/toh). Recommended: [TP-Link TL-WR703N](http://wiki.openwrt.org/toh/tp-link/tl-wr703n) (buy the TL-WR703N on [Amazon](http://www.amazon.com/gp/product/B005VEJ3GM/) or the TL-MR3020 on [http://www.newegg.com/Product/Product.aspx?Item=N82E16833704127](NewEgg))
+* A wifi router [supported by OpenWrt](http://wiki.openwrt.org/toh). Recommended: [TP-Link TL-WR703N](http://wiki.openwrt.org/toh/tp-link/tl-wr703n) (buy the TL-WR703N on [Amazon](http://www.amazon.com/gp/product/B005VEJ3GM/) or the TL-MR3020 on [NewEgg](http://www.newegg.com/Product/Product.aspx?Item=N82E16833704127))
 * A USB stick, anything over 1GB should work. Recommended: [Sandisk Cruzer Fit 8GB](http://www.sandisk.com/products/usb/drives/cruzer-fit/) (buy 8GB on [NewEgg](http://www.newegg.com/Product/Product.aspx?Item=9SIA12K10786620) or [Amazon](http://www.amazon.com/SanDisk-Cruzer-SDCZ33-008G-B35-Flash-Drive/dp/B005FYNSUA))
 * A computer with an Ethernet port
 * An ethernet cable
