@@ -10,5 +10,5 @@ Occupy.here will run on [any wifi router supported by OpenWrt](http://wiki.openw
 
 ### Installation guide
 
-1. Download occupy.here-r1.zip and unzip the contents
+1. Download occupy.here-r1.zip and unzip the contents. You should see a folder called `occupy.here`.
 2. Plug in your USB stick and copy the folder occupy.here onto it
