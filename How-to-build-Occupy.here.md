@@ -25,7 +25,7 @@ Your USB stick should be formatted as FAT 32, with a single partition. This is t
 1. Turn off your computer's wifi and connect it via **Ethernet cable** to the wifi router.
 2. **Power up the wifi router** by connecting the micro USB connector (next to the Ethernet) to a power source. When the blue light stops flashing, and stays solidly lit, you should be ready to continue.
 3. Load http://192.168.1.1/ in a browser to access the default web admin interface, username **admin** password **admin**. (On the TL-MR3020 router, the URL is http://192.168.0.254/)
-4. You should see a web interface in Mandarin Chinese. Don’t panic, this will be easy! Click the **last option** in the left-hand menu, then the **third sub-option** below that. (On the TL-MR3020 router, go to System Tools, then Firmware Upgrade.)
+4. You should see a web interface in Mandarin Chinese. Don’t panic, this will be easy! Click the **last option** in the left-hand menu, then the **third sub-option** below that. (On the TL-MR3020 router, go to System Tools &rarr; Firmware Upgrade.)
 5. You should see a thin rectangular box with a button next to it. That is the **file selection box**. Click on it to browse for the firmware to flash onto the router.
 6. Browse to the **occupy.here** folder on your computer, then look inside the **firmware** folder. Choose the file **tl-wr703n-factory.bin**.
 7. Click the **lavendar button** below and to the left of the file selection box. Confirm by clicking **OK** and wait for the firmware to flash onto the router.
@@ -38,11 +38,11 @@ At this point you should have an OpenWrt router, expanded with additional storag
 1. Connect your computer to the router via **Ethernet cable** and configure your computer so that it uses the IP address **192.168.1.2**. In OS X, go to **System Preferences** &rarr; **Network** &rarr; **Ethernet** (or Thunderbolt Ethernet). Choose **Manually** from the drop-down, then enter IP address **192.168.1.2**, Subnet Mask **255.255.255.0**, Router **192.168.1.1**.
 2. Open a **command line terminal**. On OS X, open **Applications** &rarr; **Utilities** &rarr; **Terminal.app**.
 3. Type `telnet 192.168.1.1` and press enter. You should see the "OCCUPY.HERE" ASCII banner. If your router *just* rebooted, you may need to wait a moment before it's ready for you to connect.
-4. Type `df -h`. You should see a list of mounted filesystems, including those mounted to `/usb` and `/opt`. If you instead see `/tmp/root/usb` and `/tmp/root/opt`, you should restart your router for the filesystems to get recognized properly, then telnet back in.
+4. Type `df -h`. You should see a list of mounted filesystems, including those mounted to `/usb` and `/opt`. If you don't see those, but instead you find `/tmp/root/usb` and `/tmp/root/opt`, you should restart your router for the filesystems to get recognized properly, then telnet back in.
 5. Type `cd /usb/occupy.here/bootstrap`.
-6. Type `./install.sh` to start the bootstrap process. It will take a few minutes install packages and configure the software.
-7. You will be prompted to set the root password on your router, and then confirm it by typing it again. After you've set the password, the router will reject telnet connections and start allowing connections via ssh.
-8. Once the bootstrap script finishes, your telnet session will be shut down and you should have a new wifi network available called **OCCUPY.HERE / XXXXXXXXXXXX** (the last part is set according to your router's MAC address).
+6. Type `./install.sh` to start the bootstrap process.
+7. You will be prompted to set the root password on your router, and then confirm it by typing it again. After you've set the password, the router will reject telnet connections and start allowing connections via ssh. The rest of the bootstrapping process will take a few minutes install packages and configure the software.
+8. Once the script finishes, your telnet session will be terminated and you should have a new wifi network available called **OCCUPY.HERE / XXXXXXXXXXXX** (the last part is set according to your router's MAC address).
 
 ### Using Occupy.here
 
