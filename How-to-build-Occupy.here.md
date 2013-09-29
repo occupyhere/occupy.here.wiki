@@ -1,8 +1,8 @@
 ### Technology overview
 
-Occupy.here will run on [any wifi router supported by OpenWrt](http://wiki.openwrt.org/toh), but this documentation is currently limited to a specific router, the [TP-Link TL-WR703N](http://wiki.openwrt.org/toh/tp-link/tl-wr703n). It is light, portable, and runs off a 5V USB connection. Note that the default firmware is in Chinese only. That won’t be a problem, though, even if you aren’t proficient reading Chinese. The English-language [TP-Link TL-WR3020](http://wiki.openwrt.org/toh/tp-link/tl-mr3020) can also be substituted.
+Occupy.here will run on [any wifi router supported by OpenWrt](http://wiki.openwrt.org/toh), but the custom firmware and this documentation are currently limited to the TP-Link [TL-WR703N](http://wiki.openwrt.org/toh/tp-link/tl-wr703n) or [TL-WR3020](http://wiki.openwrt.org/toh/tp-link/tl-mr3020). These routers are small, portable, and can run off a 5V USB connection. Note that the default firmware for the TL-703N is in Chinese only, and may prove slightly harder to purchase, but it is the smallest and best router for Occupy.here. Even if you aren’t proficient reading Chinese, installing the firmware should be straightforward. The English-language [TP-Link TL-WR3020](http://wiki.openwrt.org/toh/tp-link/tl-mr3020) is almost exactly the same, except slightly larger.
 
-The website software is written in PHP and stores content in a SQLite database. Other supporting services include Lighttpd and Dnsmasq. There is also ongoing research into future support for PGP encrypted messages and email-based syncing between individual routers.
+The Occupy.here website software is written in PHP and stores its content in a SQLite database. Other supporting services include Lighttpd and Dnsmasq, which are configured to simulate a captive portal (i.e., all requests redirect back to http://occupy.here/). There is ongoing research into future support for PGP encrypted messages and email-based syncing between individual routers, but this has not yet been implemented.
 
 ### Hardware requirements
 
