@@ -1,4 +1,8 @@
-Occupy.here will run on [any wifi router supported by OpenWrt](http://wiki.openwrt.org/toh), but the documentation is currently limited to a specific router, the [TP-Link TL-WR703N](http://wiki.openwrt.org/toh/tp-link/tl-wr703n). It is light, portable, and runs off a 5V USB connection. Note that the default firmware is in Chinese only. That won’t be a problem, though, even if you aren’t proficient reading Chinese. The English-language [TP-Link TL-WR3020](http://wiki.openwrt.org/toh/tp-link/tl-mr3020) can also be substituted.
+### Technology overview
+
+Occupy.here will run on [any wifi router supported by OpenWrt](http://wiki.openwrt.org/toh), but this documentation is currently limited to a specific router, the [TP-Link TL-WR703N](http://wiki.openwrt.org/toh/tp-link/tl-wr703n). It is light, portable, and runs off a 5V USB connection. Note that the default firmware is in Chinese only. That won’t be a problem, though, even if you aren’t proficient reading Chinese. The English-language [TP-Link TL-WR3020](http://wiki.openwrt.org/toh/tp-link/tl-mr3020) can also be substituted.
+
+The website software is written in PHP and stores content in a SQLite database. Other important software includes Lighttpd and Dnsmasq. There project is also researching future support for PGP encrypted messages and email-based syncing between individual routers.
 
 ### Hardware requirements
 
