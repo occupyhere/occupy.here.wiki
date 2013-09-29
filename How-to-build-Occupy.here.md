@@ -50,6 +50,6 @@ After the router is bootstrapped, the Ethernet port stops allowing telnet and ss
 
 1. Join the wifi network **OCCUPY.HERE / XXXXXXXXXXXX**.
 2. Open a browser and go to the URL: http://occupy.here/
-3. To connect via ssh, use the IP address 10.0.47.1. In order to login to ssh using public key encryption, copy your public key to /etc/config/dropbear/authorized_keys.
+3. To connect via ssh, use the IP address 10.0.47.1. Login as user **root** and use the password you entered at the beginning of the bootstrap process. If you'd like to login to ssh using public key encryption, copy your public key to /etc/config/dropbear/authorized_keys.
 
 If your Occupy.here router is connected to an Internet connection via Ethernet, you should be able to use its wifi connection instead of your usual wifi network. However, the website http://occupy.here/ will *only* be available to those on Occupy.here. Be aware that this network is open, without any password protection.
