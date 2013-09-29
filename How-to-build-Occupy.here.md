@@ -27,7 +27,7 @@ Your USB stick should be formatted as FAT 32, with a single partition. This is t
 3. Load http://192.168.1.1/ in a browser to access the default web admin interface, username **admin** password **admin**. (On the TL-MR3020 router, the URL is http://192.168.0.254/)
 4. You should see a web interface in Mandarin Chinese. Don’t panic, this will be easy! Click the **last option** in the left-hand menu, then the **third sub-option** below that. (On the TL-MR3020 router, go to System Tools &rarr; Firmware Upgrade.)
 5. You should see a thin rectangular box with a button next to it. That is the **file selection box**. Click on it to browse for the firmware to flash onto the router.
-6. Browse to the **occupy.here** folder on your computer, then look inside the **firmware** folder. Choose the file **tl-wr703n-factory.bin**. (On the TL-MR3020 router, use tl-mr3020-factory.bin**.)
+6. Browse to the **occupy.here** folder on your computer, then look inside the **firmware** folder. Choose the file **tl-wr703n-factory.bin**. (On the TL-MR3020 router, use tl-mr3020-factory.bin.)
 7. Click the **lavendar button** below and to the left of the file selection box. Confirm by clicking **OK** and wait for the firmware to flash onto the router.
 8. The router will automatically reboot and the default admin interface will attempt to reload (and fail), leaving you on a browser error page.
 
