@@ -40,10 +40,12 @@ That command will flash a fresh install of OpenWrt onto the router and then auto
 ***
 ### Step 3: Running the bootstrap script
 
-* Login to the router via SSH, if you aren't already connected: `ssh root@192.168.1.1`
+* Login to the router via telnet: `telnet 192.168.1.1`
 * Enter `df -h` and make sure you have both /usb and /opt listed in the mounted filesystems. If you don't see them, just reboot the router. If they're still not appearing after a reboot something is probably going wrong.
 * Run the bootstrap script:  
 ```
 cd /usb/occupy.here/bootstrap
 ./install.sh
 ```
+
+Installing the dependencies and configuring services may take a few minutes. If your /opt partition has been used before, you may get some warning messages about configuration files being backed up and symlinks already existing. Those are safe to ignore. Once the install process finishes, you should be able to start using Occupy.here.
