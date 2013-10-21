@@ -4,6 +4,13 @@ Occupy.here will run on [any wifi router supported by OpenWrt](http://wiki.openw
 
 The Occupy.here website software is written in PHP and stores its content in a SQLite database. Other supporting services include Lighttpd and Dnsmasq, which are configured to simulate a captive portal (i.e., all requests redirect back to http://occupy.here/). There is ongoing research into future support for PGP encrypted messages and email-based syncing between individual routers, but this has not yet been implemented.
 
+### Before you begin
+
+This guide is for installing Occupy.here on a new router, running the factory firmware. If that's not what you're looking for, check out these other guides instead:
+
+* [How to upgrade Occupy.here](https://github.com/occupyhere/occupy.here/wiki/How-to-upgrade-Occupy.here) (bundled with the source code as UPGRADE.md)
+* [Reflashing the Occupy.here firmware](https://github.com/occupyhere/occupy.here/wiki/Reflashing-the-Occupy.here-firmware)
+
 ### Hardware requirements
 
 * A wifi router [supported by OpenWrt](http://wiki.openwrt.org/toh). Recommended: [TP-Link TL-WR703N](http://wiki.openwrt.org/toh/tp-link/tl-wr703n) ([buy on Amazon](http://www.amazon.com/gp/product/B005VEJ3GM/))
