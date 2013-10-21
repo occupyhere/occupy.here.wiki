@@ -21,7 +21,7 @@ That command will flash a fresh install of OpenWrt onto the router and then auto
 ***
 ### Step 2B: Flashing the firmware from a download
 
-If you didn't see /usb mounted, or don't have an occupy.here folder on the USB stick, you'll need to [download the latest release](http://downloads.occupyhere.org/occupy.here-latest.zip), unzip it, and then run these commands from your computer to transfer the firmware onto the router. (Substitute `tl-mr3020-sysupgrade.bin` in the next two commands if your router is the [TL-MR3020](http://wiki.openwrt.org/toh/tp-link/tl-mr3020).)
+If you didn't see /usb mounted, or don't have an occupy.here folder on the USB stick, *or* if you just want to update to a new version of the firmware, you'll need to [download the latest release](http://downloads.occupyhere.org/occupy.here-latest.zip), unzip it, and then run these commands from your computer to transfer the firmware onto the router. (Substitute `tl-mr3020-sysupgrade.bin` in the next two commands if your router is the [TL-MR3020](http://wiki.openwrt.org/toh/tp-link/tl-mr3020).)
 
 ```
 cd /path/to/occupy.here
