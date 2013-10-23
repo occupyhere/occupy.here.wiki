@@ -45,7 +45,7 @@ At this point you should have an OpenWrt router, expanded with additional storag
 1. Connect your computer to the router via Ethernet cable and configure your computer so that it uses the IP address 192.168.1.2. In OS X, go to System Preferences > Network > Ethernet (or Thunderbolt Ethernet). Choose Manually from the drop-down, then enter IP address 192.168.1.2, Subnet Mask 255.255.255.0, Router 192.168.1.1.
 2. Open a command line terminal. On OS X, open Applications > Utilities > Terminal.app.
 3. Type `telnet 192.168.1.1` and press enter. You should see the "OCCUPY.HERE" ASCII banner. If your router *just* rebooted, you may need to wait a moment before it's ready for you to connect.
-4. Type `df -h`. You should see a list of mounted filesystems. If you don't see `/usb` on the list but you do see `/tmp/root/usb`, you can mount it by typing: `mount /dev/sda1 /usb`.
+4. Type `df -h`. You should see a list of mounted filesystems. If you don't see `/usb` on the list (you may see `/tmp/root/usb` instead), mount it by typing: `mount /dev/sda1 /usb`.
 5. Type `cd /usb/occupy.here/bootstrap`.
 6. Type `./install.sh` to start the bootstrap process.
 7. You will be prompted to set the root password on your router, and then confirm it by typing it again. After you've set the password, the router will reject telnet connections and start allowing connections via ssh. The rest of the bootstrapping process will take a few minutes install packages and configure the software.
