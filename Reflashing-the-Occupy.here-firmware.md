@@ -41,7 +41,7 @@ That command will flash a fresh install of OpenWrt onto the router and then auto
 ### Step 3: Running the bootstrap script
 
 * Login to the router via telnet: `telnet 192.168.1.1`
-* Enter `df -h` and make sure you have both /usb and /opt listed in the mounted filesystems. If you don't see them, just reboot the router. If they're still not appearing after a reboot something is probably going wrong.
+* Enter `df -h` and make sure you have /usb listed in the mounted filesystems. If you don't see it there, just run `mount /dev/sda1 /usb` and check `df -h` again to see if it's there.
 * Run the bootstrap script:  
 ```
 cd /usb/occupy.here/bootstrap
