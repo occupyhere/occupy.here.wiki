@@ -24,7 +24,7 @@ This guide is for installing Occupy.here on a new router, running the factory fi
 Your USB stick should be formatted as FAT 32, with a single partition. This is the default on most USB sticks, so you shouldn't have to do anything special.
 
 1. Download the latest [occupy.here release](http://downloads.occupyhere.org/occupy.here-latest.zip) and unzip the contents. You should see a folder called 'occupy.here'.
-2. Plug in your USB stick and copy the 'occupy.here' folder onto it. Keep the original folder on your computer, you'll need it again in a minute. Note that your folder may be called 'occupy.here-r3'. You'll just need to rename it to plain 'occupy.here'.
+2. Plug in your USB stick and copy the 'occupy.here' folder onto it. Keep the original folder on your computer, you'll need it again in a minute. Note that your folder may be called 'occupy.here-r[n]' (where [n] is the revision number). You should rename the folder 'occupy.here'.
 3. Eject the USB stick and plug it into your wifi router.
 
 ### Preparing the wifi router
