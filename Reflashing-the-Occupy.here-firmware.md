@@ -32,7 +32,7 @@ Next, log back into the router via SSH and install the firmware.
 
 ```
 ssh root@192.168.1.1
-mtd -r write /etc/tl-wr703n-sysupgrade.bin firmware
+mtd -r write /tmp/tl-wr703n-sysupgrade.bin firmware
 ```
 
 That command will flash a fresh install of OpenWrt onto the router and then automatically reboot it. Continue onto Step 3: Running the bootstrap script.
